@@ -1,0 +1,9 @@
+Product-private SDK, bounded host lookup, workspace, Core service and Skill
+patterns are adapted from the MIT-licensed DCC-MCP independent EffectCraft
+candidate at 4b853088eccf15bcaea3430f8136efb3aff65d03. They are retained locally
+pending evidence-based extraction into the existing SDK/Core, not a new shared
+framework. WordCraft document policy is independent and newly implemented.
+
+WordCraft is an upstream product of Storytold. Upstream root code licenses and
+NOTICE remain distinct from this adapter's MIT license; third-party content,
+fonts and marks retain their terms. No upstream runtime is redistributed here.
