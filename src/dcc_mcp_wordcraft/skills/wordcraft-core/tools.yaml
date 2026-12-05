@@ -1,0 +1,54 @@
+tools:
+  - name: native_tools
+    description: Discover live official MCP schemas and mark this adapter's reviewed execution subset.
+    input_schema: {type: object, properties: {}, additionalProperties: false}
+    output_schema: {type: object}
+    read_only: true
+    destructive: false
+    idempotent: true
+    execution: sync
+    affinity: any
+    enforce_thread_affinity: true
+    annotations: {read_only_hint: true, destructive_hint: false, idempotent_hint: true, open_world_hint: false}
+    timeout_hint_secs: 60
+    source_file: scripts/native_tools.py
+  - name: native_describe
+    description: Read one live official tool schema and whether execution is admitted.
+    input_schema:
+      type: object
+      properties:
+        name: {type: string, minLength: 1}
+      required: [name]
+      additionalProperties: false
+    output_schema: {type: object}
+    read_only: true
+    destructive: false
+    idempotent: true
+    execution: sync
+    affinity: any
+    enforce_thread_affinity: true
+    annotations: {read_only_hint: true, destructive_hint: false, idempotent_hint: true, open_world_hint: false}
+    timeout_hint_secs: 60
+    source_file: scripts/native_describe.py
+  - name: native_call
+    description: >-
+      Call a reviewed native tool after live schema validation. May edit an owned
+      document or create new DOCX/PDF/TXT files. Paths are logical basenames;
+      unknown outcomes revoke reuse and are never automatically replayed.
+    input_schema:
+      type: object
+      properties:
+        name: {type: string, minLength: 1}
+        arguments: {type: object}
+      required: [name]
+      additionalProperties: false
+    output_schema: {type: object}
+    read_only: false
+    destructive: true
+    idempotent: false
+    execution: sync
+    affinity: any
+    enforce_thread_affinity: true
+    annotations: {read_only_hint: false, destructive_hint: true, idempotent_hint: false, open_world_hint: false}
+    timeout_hint_secs: 120
+    source_file: scripts/native_call.py
