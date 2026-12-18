@@ -1,0 +1,38 @@
+[
+  {
+    "path": "crates/engine/src/cmd/file.rs",
+    "sha256": "04e6161ed097e97c3c5d40d3285df18157a773df91d9bcfe2b5ec2d435b714e9",
+    "bytes": 27834,
+    "source": "https://github.com/storytold/wordcraft/blob/9130181a5fdaee2293e67756fd5458c601489f3c/crates/engine/src/cmd/file.rs"
+  },
+  {
+    "path": "crates/engine/src/cmd/inspector.rs",
+    "sha256": "23238fe6916a0d0c7d4af0d73158aec10defd3b5875afc319f2edf148c6b21ca",
+    "bytes": 6033,
+    "source": "https://github.com/storytold/wordcraft/blob/9130181a5fdaee2293e67756fd5458c601489f3c/crates/engine/src/cmd/inspector.rs"
+  },
+  {
+    "path": "crates/docx/src/write/mod.rs",
+    "sha256": "a7aca926b68908c88ef1117169731b1e562c37961601d8af06be2d7b326a59a1",
+    "bytes": 62865,
+    "source": "https://github.com/storytold/wordcraft/blob/9130181a5fdaee2293e67756fd5458c601489f3c/crates/docx/src/write/mod.rs"
+  },
+  {
+    "path": "crates/docx/src/write/story.rs",
+    "sha256": "78f5f0625b91b3da419d617e8bde8c3deb0749de4caeaefd21054db250f0e2a3",
+    "bytes": 86890,
+    "source": "https://github.com/storytold/wordcraft/blob/9130181a5fdaee2293e67756fd5458c601489f3c/crates/docx/src/write/story.rs"
+  },
+  {
+    "path": "crates/docx/src/write/props.rs",
+    "sha256": "ac6307b7b73fadef91791008484f0ea0b477736f5338cb6f38162eb401b4fbf3",
+    "bytes": 24000,
+    "source": "https://github.com/storytold/wordcraft/blob/9130181a5fdaee2293e67756fd5458c601489f3c/crates/docx/src/write/props.rs"
+  },
+  {
+    "path": "crates/docx/src/package.rs",
+    "sha256": "a4981e776f6a09ee6a9a324402559983f80d43ebe282f20464d88c32c403c4df",
+    "bytes": 25601,
+    "source": "https://github.com/storytold/wordcraft/blob/9130181a5fdaee2293e67756fd5458c601489f3c/crates/docx/src/package.rs"
+  }
+]
