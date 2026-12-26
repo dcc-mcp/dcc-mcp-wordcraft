@@ -25,6 +25,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Check documentation contract
+        # docs/upstream/docs--mcp.md is a hash-verified verbatim upstream snapshot
+        # recorded in docs/upstream/source-receipts.json; its relative link to
+        # control-protocol.md#keys only exists in the upstream repository.
         run: >-
           python -c
           "import pathlib, sys, urllib.request;
@@ -32,5 +35,5 @@ jobs:
           target.write_bytes(urllib.request.urlopen(
           'https://raw.githubusercontent.com/dcc-mcp/dcc-mcp-core/main/scripts/docs_lint.py',
           timeout=30).read());
-          sys.argv = ['docs_lint.py', '.', '--fail-on', 'warning'];
+          sys.argv = ['docs_lint.py', '.', '--exclude-path', 'docs/upstream/docs--mcp.md', '--fail-on', 'warning'];
           exec(compile(target.read_bytes(), str(target), 'exec'), {'__name__': '__main__'})"
